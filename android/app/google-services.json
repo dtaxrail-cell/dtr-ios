@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "621708089115",
+    "project_id": "dtaxrail-d838e",
+    "storage_bucket": "dtaxrail-d838e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621708089115:android:f4b449b988cbbcc809e5be",
+        "android_client_info": {
+          "package_name": "com.taxeasy.itr.itr_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "621708089115-ee58625ib5tt5uaraim0vuik9rjnd1sf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.taxeasy.itr.itr_app",
+            "certificate_hash": "202a0c9221f6af3a550f666ba4178131e1d5a722"
+          }
+        },
+        {
+          "client_id": "621708089115-obr2dv9l8v184ed4bfq03kte8cas5c4j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.taxeasy.itr.itr_app",
+            "certificate_hash": "2e5b251d6c063eada675e719aa3e936a954d4c33"
+          }
+        },
+        {
+          "client_id": "621708089115-0673fb63hrhb4fogtpncb2ljhj134maf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb9gD3YrQCAWRhwXOSgIKLje5n9z-u5T0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "621708089115-0673fb63hrhb4fogtpncb2ljhj134maf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "621708089115-ogd7uin0ucs5ihn07n1gv7logmneqeci.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.taxeasy.itr.dtrApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

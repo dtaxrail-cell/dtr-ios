@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>621708089115-ogd7uin0ucs5ihn07n1gv7logmneqeci.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.621708089115-ogd7uin0ucs5ihn07n1gv7logmneqeci</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>621708089115-ee58625ib5tt5uaraim0vuik9rjnd1sf.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyALtvvbcU5wxXdkw_q5ghoAbUXfZ0ikMB4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>621708089115</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.taxeasy.itr.dtrApp</string>
+	<key>PROJECT_ID</key>
+	<string>dtaxrail-d838e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>dtaxrail-d838e.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:621708089115:ios:b71147ce988ee28109e5be</string>
+</dict>
+</plist>
